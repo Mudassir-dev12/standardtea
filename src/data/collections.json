@@ -1,0 +1,46 @@
+[
+  {
+    "id": "peshawari-khawa",
+    "name": "Peshawari Khawa",
+    "bgWord": "Khawa&TEA",
+    "description": "Delicate, antioxidant-rich Peshawari green tea steamed gently for a clean, floral, and revitalizing finish.",
+    "icon": "sprout",
+    "image": "/images/slider/1.png",
+    "productSlug": "danedar-tea",
+    "accent": "#0F5132",
+    "bgColor": "#F4FAF6"
+  },
+  {
+    "id": "prime-mixture",
+    "name": "Prime Mixture",
+    "bgWord": "Prime&TEA",
+    "description": "Full-bodied Kenyan & Assam blends crafted for authentic Pakistani chai and brisk morning cups.",
+    "icon": "leaf",
+    "image": "/images/slider/2.png",
+    "productSlug": "prime-mixture-tea",
+    "accent": "#5A2D1B",
+    "bgColor": "#FDF9E8"
+  },
+  {
+    "id": "chocolate-tea",
+    "name": "Chocolate Tea",
+    "bgWord": "Choco&TEA",
+    "description": "Roasted cocoa nibs married with smooth tea leaves for a velvety, aromatic cup without the heaviness.",
+    "icon": "sparkles",
+    "image": "/images/slider/3.png",
+    "productSlug": "chocolate-tea",
+    "accent": "#5A2D1B",
+    "bgColor": "#FAF5F2"
+  },
+  {
+    "id": "kashmiri-tea",
+    "name": "Kashmiri Tea",
+    "bgWord": "Pink&TEA",
+    "description": "Traditional green-leaf noon chai infused with star anise, cardamom, and crushed pistachios.",
+    "icon": "flower",
+    "image": "/images/slider/4.png",
+    "productSlug": "standard-elaichi-tea-pack-2",
+    "accent": "#9E4760",
+    "bgColor": "#FDF4F6"
+  }
+]
