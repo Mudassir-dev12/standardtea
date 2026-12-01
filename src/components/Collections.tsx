@@ -218,14 +218,14 @@ export default function Collections() {
             </div>
           </div>
 
-          {/* Right Side: Same Clockwise circle_slider wheel animation as PC */}
-          <div className="col-span-7 relative flex items-center justify-center">
-            <div className="circle_slider relative h-72 w-full sm:h-84 flex items-center justify-center overflow-visible">
+          {/* Right Side: Same Clockwise circle_slider wheel animation as PC, sized to avoid right-edge clipping */}
+          <div className="col-span-7 relative flex items-center justify-center pr-3 sm:pr-0">
+            <div className="circle_slider relative h-64 w-full sm:h-80 flex items-center justify-center overflow-visible">
               <div
-                className="cir_slide_drink relative w-60 h-60 sm:w-72 sm:h-72 transition-transform duration-[2000ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform"
+                className="cir_slide_drink relative w-44 h-44 sm:w-64 sm:h-64 -translate-x-2 sm:translate-x-0 transition-transform duration-[2000ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform"
                 style={{
                   transformOrigin: "50% 210%",
-                  transform: `rotate(${wheelRotation}deg)`,
+                  transform: `rotate(${activeIndex * STEP_DEG + 6}deg)`,
                 }}
               >
                 {collections.map((item, idx) => {
@@ -242,7 +242,7 @@ export default function Collections() {
                         transform: `rotate(${slideAngle}deg)`,
                       }}
                     >
-                      <figure className="relative flex h-60 w-60 sm:h-72 sm:w-72 items-center justify-center">
+                      <figure className="relative flex h-44 w-44 sm:h-64 sm:w-64 items-center justify-center">
                         <div
                           aria-hidden="true"
                           className={`cir_gifimg pointer-events-none absolute -top-5 inset-x-0 h-20 transition-all duration-700 ${
